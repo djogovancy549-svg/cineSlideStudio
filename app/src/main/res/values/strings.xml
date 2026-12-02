@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Studio Suara AI</string>
+    <string name="cd_play_scene">Putar adegan</string>
+    <string name="cd_play_all">Putar semua</string>
+    <string name="cd_stop_play">Henti pemutaran</string>
+    <string name="cd_fullscreen">Layar penuh</string>
+    <string name="cd_preview_canvas">Pratinjau kanvas studio</string>
+    <string name="cd_close_dialog">Tutup dialog</string>
+</resources>
